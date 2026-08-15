@@ -70,8 +70,7 @@ Estudiante de quinto semestre de Ingeniería en Sistemas Computacionales, apasio
 
 ### 📫 ¿Cómo contactarme?
 
-<div align="center">
-  <a href="mailto:vmandujanobautista@gmail.com"><img src="https://img.shields.io/badge/Email-004B87?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  
-<a href="www.linkedin.com/in/victor-mandujano-bautista"><img src="https://img.shields.io/badge/LinkedIn-005C84?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-</div>
+* 🌐 **LinkedIn:** (www.linkedin.com/in/victor-mandujano-bautista)
+* :octocat: **GitHub:** [@vmandujanobautista-beep](https://github.com/vmandujanobautista-beep)
+* ✉️ **Email:** [vmandujanobautista@gmail.com]
+
