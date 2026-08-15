@@ -1,3 +1,5 @@
+
+
 <div align="center">
   <h1>¡Hola! Soy Victor Mandujano Bautista 👋</h1>
   <h3>Estudiante de Ingeniería | Desarrollador Full-Stack | Entusiasta del Análisis de Datos</h3>
@@ -56,21 +58,28 @@ Estudiante de quinto semestre de Ingeniería en Sistemas Computacionales, apasio
   <img src="https://img.shields.io/badge/PyQt6-004B87?style=for-the-badge&logo=qt&logoColor=white" alt="PyQt6" />
 </p>
 
+**IDEs e Inteligencia Artificial**  
+<p align="left">
+  <img src="https://img.shields.io/badge/VS_Code-004B87?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+  <img src="https://img.shields.io/badge/IntelliJ_IDEA-004B87?style=for-the-badge&logo=intellijidea&logoColor=white" alt="IntelliJ IDEA" />
+  <img src="https://img.shields.io/badge/PyCharm-004B87?style=for-the-badge&logo=pycharm&logoColor=white" alt="PyCharm" />
+  <img src="https://img.shields.io/badge/Gemini-004B87?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
+  <img src="https://img.shields.io/badge/ChatGPT-004B87?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT" />
+  <img src="https://img.shields.io/badge/Claude-004B87?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
+  <img src="https://img.shields.io/badge/Antigravity-004B87?style=for-the-badge" alt="Antigravity" />
+  <img src="https://img.shields.io/badge/Manus-004B87?style=for-the-badge" alt="Manus" />
+</p>
+
 ---
 
-### 📊 Mis Estadísticas en GitHub
+### 🚀 Proyecto Destacado
 
-![Estadísticas de GitHub](https://github-readme-stats.vercel.app/api?username=vmandujanobautista-beep&show_icons=true&theme=transparent&hide_border=true&title_color=004B87&icon_color=005C84&text_color=333333)
+**[NeoVet - Sistema de Gestión Veterinaria](https://github.com/vmandujanobautista-beep/Proyecto-Veterinaria)**  
+*Plataforma SaaS Full-Stack diseñada para la administración integral de clínicas.*
 
-![Lenguajes Top](https://github-readme-stats.vercel.app/api/top-langs/?username=vmandujanobautista-beep&layout=compact&theme=transparent&hide_border=true&title_color=004B87&text_color=333333)
+- **Módulo Médico:** Control dinámico de agenda e historiales, estructurando correctamente relaciones de datos de Uno a Muchos (Cliente-Mascota).
+- **Punto de Venta (POS):** Procesamiento de ventas, gestión de recibos y control de operaciones comerciales en tiempo real.
+- **Inteligencia de Negocios:** Dashboards integrados con métricas clave (KPIs) y gráficas de auditoría para la toma de decisiones.
+- **Arquitectura:** Construido bajo una arquitectura de bases de datos relacional optimizada e interfaces limpias de alta usabilidad.
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=vmandujanobautista-beep&theme=transparent&hide_border=true&title_color=004B87&text_color=333333&icon_color=005C84&ring=004B87&fire=005C84)
----
-
-
-### 📫 ¿Cómo contactarme?
-
-* 🌐 **LinkedIn:** (www.linkedin.com/in/victor-mandujano-bautista)
-* :octocat: **GitHub:** [@vmandujanobautista-beep](https://github.com/vmandujanobautista-beep)
-* ✉️ **Email:** [vmandujanobautista@gmail.com]
 
