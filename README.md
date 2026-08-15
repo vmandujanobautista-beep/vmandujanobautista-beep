@@ -61,12 +61,13 @@ Estudiante de quinto semestre de Ingeniería en Sistemas Computacionales, apasio
 ### 📊 Mis Estadísticas en GitHub
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=vmandujanobautista-beep&show_icons=true&theme=transparent&hide_border=true&title_color=004B87&icon_color=005C84&text_color=333333" alt="Estadísticas de GitHub" />
+  <img src="https://github-readme-stats.vercel.app/api?username=vmandujanobautista-beep&show_icons=true&theme=transparent&hide_border=true&title_color=004B87&icon_color=005C84&text_color=333333&v=2" alt="Estadísticas de GitHub" />
   <br>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vmandujanobautista-beep&layout=compact&theme=transparent&hide_border=true&title_color=004B87&text_color=333333" alt="Lenguajes Top" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vmandujanobautista-beep&layout=compact&theme=transparent&hide_border=true&title_color=004B87&text_color=333333&v=2" alt="Lenguajes Top" />
 </div>
 
 ---
+
 
 ### 📫 ¿Cómo contactarme?
 
